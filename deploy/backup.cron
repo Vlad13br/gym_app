@@ -1,0 +1,2 @@
+# копія бази щоночі о 03:40, зберігаються 30 днів
+40 3 * * * gym mkdir -p /var/lib/gym/backups && sqlite3 /var/lib/gym/gym.db ".backup '/var/lib/gym/backups/gym-$(date +\%F).db'" && find /var/lib/gym/backups -name 'gym-*.db' -mtime +30 -delete

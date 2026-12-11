@@ -1,0 +1,8 @@
+# що вправа помітно навантажує, щоб ШІ врахував травми: місце|id вправ
+поперек|deadlift rack-pull trap-deadlift rdl squat front-squat smith-squat hack leg-press t-bar ohp hyper back-ext-machine kb-swing sandbag rower skierg calf-smith burpee bar-curl ez-curl upright-row
+хребет згори|shrug squat front-squat smith-squat calf-smith goblet ohp trap-deadlift
+скручування хребта|rotation woodchop medball
+коліна|squat front-squat smith-squat goblet lunge bulgarian leg-ext leg-press leg-press-seated hack box jump-rope treadmill curve-run burpee stairs sandbag climber
+плечові суглоби|dips bench-dips bench incline-bench decline-bench smith-bench db-fly pec-deck ohp db-press shoulder-press shoulder-plates upright-row front-raise monkey pullup ropes
+удар на стопи|treadmill curve-run jump-rope burpee box climber
+зап'ястя|pushup bosu climber arm-table front-squat bar-curl plank

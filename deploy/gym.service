@@ -1,0 +1,23 @@
+[Unit]
+Description=Gym tracker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=gym
+WorkingDirectory=/opt/gym
+EnvironmentFile=/etc/gym.env
+Environment=PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/opt/gym/vendor GYM_DB=/var/lib/gym/gym.db GYM_PORT=8091
+ExecStart=/usr/bin/python3 -m app.server
+StateDirectory=gym
+StateDirectoryMode=0700
+Restart=always
+RestartSec=10
+MemoryMax=200M
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

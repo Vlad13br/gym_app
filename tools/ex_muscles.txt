@@ -1,0 +1,67 @@
+# вправи|головні м'язи (підхід = 1)|допоміжні (підхід = 0,5). Кардіо сюди не входить
+pec-deck db-fly|ch-mid|d-front
+cable-fly|ch-mid|ch-low d-front
+chest-press chest-press-plates|ch-mid|ch-low d-front tri-lat
+bench smith-bench db-bench|ch-mid|ch-up ch-low d-front tri-lat
+incline-bench db-incline|ch-up|ch-mid d-front tri-lat
+decline-bench|ch-low|ch-mid tri-lat
+dips|ch-low tri-lat|tri-long d-front
+pushup bosu|ch-mid|ch-low d-front tri-lat abs-up
+lat-pulldown pulldown-plates|lat-up|lat-low mid bi-long bi-short
+lat-v|lat-low|lat-up mid bi-long bi-short
+pullup grav-pullup|lat-up|lat-low mid trap-low bi-long bi-short
+seated-row|mid lat-low|trap-low d-rear bi-long bi-short
+machine-row row-plates|mid|lat-low trap-low d-rear bi-long bi-short
+trx-row|mid|lat-low d-rear bi-long bi-short
+t-bar|mid|lat-low trap-low d-rear low bi-long bi-short
+db-row one-cable-row|lat-low mid|lat-up d-rear bi-long bi-short
+straight-pulldown|lat-low|lat-up tri-long
+back-ext-machine|low|
+hyper|low|glute ham
+deadlift|low glute ham|trap-up mid quad fore
+rack-pull|low trap-up|glute ham mid fore
+trap-deadlift|quad glute|low ham trap-up fore
+shrug|trap-up|fore
+shoulder-press shoulder-plates db-press|d-front|d-mid ch-up tri-lat
+ohp|d-front|d-mid ch-up tri-lat trap-up
+lateral lateral-machine cable-lateral|d-mid|
+front-raise|d-front|d-mid
+upright-row|d-mid trap-up|d-front
+rear-delt band-apart|d-rear|mid
+face-pull|d-rear|mid trap-low
+curl-machine cable-curl|bi-long bi-short|brach
+preacher|bi-short|bi-long brach
+db-curl bar-curl ez-curl|bi-long bi-short|brach fore
+hammer|brach fore|bi-long
+triceps-machine pushdown rope-pushdown kickback|tri-lat|tri-long
+skull|tri-long|tri-lat
+bench-dips|tri-lat|tri-long ch-low d-front
+grav-dips|tri-lat ch-low|tri-long d-front
+arm-table|fore|brach bi-long
+leg-press leg-press-seated|quad glute|add
+hack goblet|quad|glute add
+leg-ext|quad|
+front-squat|quad|glute abs-up
+squat|quad glute|add ham low
+smith-squat|quad glute|add
+sandbag|quad glute|low
+lunge bulgarian|quad glute|ham gmed
+box|quad glute|gmed
+leg-curl|ham|gastro
+ball-curl|ham|glute
+rdl|ham glute|low
+kb-swing|glute ham|low
+hip-thrust cable-kick|glute|ham
+adductor|add|
+abductor|gmed|glute
+band-walk|gmed|
+calf-seated|soleus|gastro
+calf-smith|gastro|soleus
+crunch-machine crunch cable-crunch ball-crunch|abs-up|abs-low
+knee-raise wall-raise|abs-low|abs-up
+rotation woodchop medball|obl|abs-up
+plank|abs-up|abs-low obl
+climber|abs-low|abs-up obl
+monkey|fore|lat-up lat-low
+ropes||d-front d-mid abs-up fore
+burpee||quad ch-mid tri-lat

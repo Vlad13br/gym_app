@@ -1,0 +1,8 @@
+.venv/
+.env
+*.db*
+__pycache__/
+.pytest_cache/
+deploy/host
+CLAUDE.md
+node_modules/
